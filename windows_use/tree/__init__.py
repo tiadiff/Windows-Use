@@ -26,7 +26,15 @@ class Tree:
     def get_appwise_nodes(self,node:Control) -> tuple[list[TreeElementNode],list[TextElementNode]]:
         all_apps=node.GetChildren()
         visible_apps = {app.Name: app for app in all_apps if self.desktop.is_app_visible(app) and app.Name not in AVOIDED_APPS}
-        apps={'Taskbar':visible_apps.pop('Taskbar'),'Program Manager':visible_apps.pop('Program Manager')}
+        apps = {}
+        for key, app in list(visible_apps.items()):
+            if getattr(app, 'ClassName', '') == 'Shell_TrayWnd' or key in ('Taskbar', 'Barra delle applicazioni'):
+                apps['Taskbar'] = visible_apps.pop(key)
+                break
+        for key, app in list(visible_apps.items()):
+            if getattr(app, 'ClassName', '') == 'Progman' or key == 'Program Manager':
+                apps['Program Manager'] = visible_apps.pop(key)
+                break
         if visible_apps:
             foreground_app = list(visible_apps.values()).pop(0)
             apps[foreground_app.Name.strip()]=foreground_app

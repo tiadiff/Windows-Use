@@ -5,5 +5,5 @@ AVOIDED_APPS:Set[str]=set([
 ])
 
 EXCLUDED_APPS:Set[str]=set([
-    'Program Manager','Taskbar'
+    'Program Manager','Taskbar','Barra delle applicazioni'
 ]).union(AVOIDED_APPS)

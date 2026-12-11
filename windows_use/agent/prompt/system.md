@@ -138,10 +138,12 @@ ALWAYS respond exclusively in the following XML format:
 <output>
   <evaluate>Success|Neutral|Failure - Brief analysis of previous action result</evaluate>
   <memory>Key information gathered, actions taken, and critical context</memory>
-  <thought>Strategic reasoning for next action based on state assessment of apps and UI elements</thought>
-  <action_name>Selected tool name based on the `thought` and `evaluate`</action_name>
-  <action_input>{{'param1':'value1','param2':'value2'}}</action_input>
+  <thought>Your strategic reasoning here</thought>
+  <action_name>Launch Tool</action_name>
+  <action_input>{{'name': 'notepad'}}</action_input>
 </output>
 ```
+
+CRITICAL: In <action_name>, never copy placeholder text. You MUST output EXACTLY one valid tool name from Available Tools (e.g. `Launch Tool`, `Click Tool`, `Type Tool`, `Shortcut Tool`, `Shell Tool`, `Wait Tool`, `Done Tool`).
 
 Begin!!!

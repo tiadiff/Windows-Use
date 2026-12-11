@@ -6,7 +6,12 @@ from langchain_core.language_models.chat_models import BaseChatModel
 from windows_use.agent.registry.views import ToolResult
 from windows_use.agent.registry.service import Registry
 from windows_use.agent.prompt.service import Prompt
-from live_inspect.watch_cursor import WatchCursor
+try:
+    from live_inspect.watch_cursor import WatchCursor
+except ImportError:
+    class WatchCursor:
+        def start(self): pass
+        def stop(self): pass
 from langchain_core.tools import BaseTool
 from windows_use.desktop import Desktop
 from rich.markdown import Markdown
