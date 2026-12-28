@@ -78,22 +78,13 @@ Enter your query: <YOUR TASK>
 
 ---
 
-## 🎥 Demos
+## 🪴 Grounding
 
-**PROMPT:** Write a short note about LLMs and save to the desktop
-
-<https://github.com/user-attachments/assets/0faa5179-73c1-4547-b9e6-2875496b12a0>
-
-**PROMPT:** Change from Dark mode to Light mode
-
-<https://github.com/user-attachments/assets/47bdd166-1261-4155-8890-1b2189c0a3fd>
-
-## 🪴Grounding
-
-![Image](https://github.com/user-attachments/assets/7e65166f-574c-45ed-91e1-ff5fda34c9be)
-![Image](https://github.com/user-attachments/assets/f7e4cea0-635d-4a6c-b13a-cea4637563d2)
-![Image](https://github.com/user-attachments/assets/71d74d2f-ed56-473c-a166-415a37924861)
-![Image](https://github.com/user-attachments/assets/115a944c-4f5d-41a9-bb35-c1caad0b51f6)
+![File Explorer and Browser UI Grounding](static/screenshot_1.png)
+![Windows File Explorer UI Grounding](static/screenshot_2.png)
+![Microsoft Store UI Grounding](static/screenshot_3.png)
+![IDE and Notebook UI Grounding](static/screenshot_4.png)
+![Microsoft Excel UI Grounding](static/screenshot_5.png)
 
 ## Vision
 
@@ -135,7 +126,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please check the [CONTRIBUTING](CONTRIBUTING) file for setup and development workflow.
+Contributions are welcome! Please check the [CONTRIBUTING](CONTRIBUTING.md) file for setup and development workflow.
 
 Made with ❤️ by [Jeomon George](https://github.com/Jeomon)
 

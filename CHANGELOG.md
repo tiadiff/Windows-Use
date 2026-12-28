@@ -5,3 +5,7 @@
 ### Added
 
 - `README.md`, `static/windows-use-gui.png`: Added the Windows-Use GUI screenshot at the top of the README below the title, badges, and overview.
+
+### Fixed
+
+- `README.md`: Removed broken 403 demo video embeds, replaced broken 404 Grounding URLs with local `static/screenshot_1.png`–`screenshot_5.png` assets, and fixed the `CONTRIBUTING.md` link.
