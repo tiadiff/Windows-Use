@@ -24,6 +24,10 @@
 
 **Windows-Use** is a powerful automation agent that interact directly with the Windows at GUI layer. It bridges the gap between AI Agents and the Windows OS to perform tasks such as opening apps, clicking buttons, typing, executing shell commands, and capturing UI state all without relying on traditional computer vision models. Enabling any LLM to perform computer automation instead of relying on specific models for it.
 
+<div align="center">
+  <img src="static/windows-use-gui.png" alt="Windows-Use Desktop and Vector Automation GUI" width="840">
+</div>
+
 ## 🛠️Installation Guide
 
 ### **Prerequisites**
