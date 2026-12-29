@@ -22,11 +22,13 @@
 
 <br>
 
-**Windows-Use** is a powerful automation agent that interact directly with the Windows at GUI layer. It bridges the gap between AI Agents and the Windows OS to perform tasks such as opening apps, clicking buttons, typing, executing shell commands, and capturing UI state all without relying on traditional computer vision models. Enabling any LLM to perform computer automation instead of relying on specific models for it.
+**Windows-Use** is an automation agent that interacts directly with Windows at the GUI layer. It bridges the gap between AI Agents and the Windows OS to perform tasks such as opening apps, clicking buttons, typing, executing shell commands, and capturing UI state all without relying on traditional computer vision models. Enabling any LLM to perform computer automation instead of relying on specific models for it.
 
-<div align="center">
-  <img src="static/windows-use-gui.png" alt="Windows-Use Desktop and Vector Automation GUI" width="840">
-</div>
+> **This is a fork of [CursorTouch/Windows-Use](https://github.com/CursorTouch/Windows-Use)** with a few fixes:
+>
+> - it works when Windows is in Italian or in another language, because the taskbar is recognized by its class and not by its English name;
+> - it runs with the current versions of LangChain;
+> - the model is told more clearly to answer with the name of an existing tool.
 
 ## 🛠️Installation Guide
 
@@ -38,17 +40,19 @@
 
 ### **Installation Steps**
 
-**Install using `uv`:**
+**Install this fork using `uv`:**
 
 ```bash
-uv pip install windows-use
-````
+uv pip install git+https://github.com/tiadiff/Windows-Use.git
+```
 
 Or with pip:
 
 ```bash
-pip install windows-use
+pip install git+https://github.com/tiadiff/Windows-Use.git
 ```
+
+`pip install windows-use`, without the address, installs the original package.
 
 ## ⚙️Basic Usage
 
@@ -77,6 +81,12 @@ Enter your query: <YOUR TASK>
 ```
 
 ---
+
+## 🖼️ Graphical interface
+
+![Windows-Use in a window, with the message to send, the recipients and the pause between checks](static/windows-use-gui.png)
+
+This graphical front end is not part of the repository yet.
 
 ## 🪴 Grounding
 
@@ -118,7 +128,7 @@ Talk to your computer. Watch it get things done.
 
 ## ⚠️ Caution
 
-Agent interacts directly with your Windows OS at GUI layer to perform actions. While the agent is designed to act intelligently and safely, it can make mistakes that might bring undesired system behaviour or cause unintended changes. Try to run the agent in a sandbox envirnoment.
+Agent interacts directly with your Windows OS at GUI layer to perform actions. While the agent is designed to act intelligently and safely, it can make mistakes that might bring undesired system behaviour or cause unintended changes. Try to run the agent in a sandbox environment.
 
 ## 🪪 License
 
